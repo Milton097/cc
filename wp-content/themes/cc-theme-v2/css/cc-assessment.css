@@ -1,0 +1,341 @@
+/** Hash Configs **/
+
+
+/* Importing Google Fonts for different sections of the website */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Handlee&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:wght@100;300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+:root {
+    /** Font **/
+    --font1: ;
+    --font2: ;
+    --font3: ;
+    --font4: ;
+    --fontSize1: 5rem;
+    --fontSize2: 2rem;
+    --fontSize3: ;
+    --fontSize4: ;
+    --fontSize5: ;
+    --fontSize6: ;
+    /** Colors **/
+    /* --color1: #ADA2FF; */
+    --color2: #2D294E;
+    --color3: ;
+    --color4: ;
+    --color5: ;
+    --color6: ;
+    --color7: ;
+    /* Percentage variables */
+    --xs: 1%;
+    --sm: 2.5%;
+    --md: 5%;
+    --lg: 7.5%;
+    --xl: 10%;
+    /* Pixel variables */
+    --px-xs: 1%;
+    --px-sm: 2.5%;
+    --px-md: 5%;
+    --px-lg: 7.5%;
+    --px-xl: 10%;
+}
+
+/** Hash Configs Ends **/
+
+/* ==================================================================================================== */
+
+.glassEffect_colors {
+    --color1: #cad1e4;
+    /* dashboard_bglayer1 */
+    --color2: linear-gradient(to bottom right, rgba(255, 255, 255, 0.3)100%, rgba(255, 255, 255, 0.3) 0%);
+    /* dashboard_bglayer2*/
+    --color3: linear-gradient(to bottom right, rgba(255, 255, 255, 0.4) 100%, rgba(255, 255, 255, 0.2) 0%);
+    /* dashboard_bglayer3*/
+    --color4: linear-gradient(to bottom right, rgba(255, 255, 255, 0.6) 100%, rgba(255, 255, 255, 0.4) 0%);
+    --color5: #ffffff;
+    /* white color */
+    --color6: #C9CDE6;
+    /* toggle button bg color */
+    --color7: #433D66;
+    /* button1 color*/
+    --color8: #9197B7;
+    /* button2 color*/
+    --color9: #C9CDE6;
+    /* button2 bgcolor*/
+    --color10: rgb(255, 255, 255, 0.5);
+    /* student report bgcolor*/
+    --color11: #151515;
+    /* student title color and report content*/
+    --color12: #9197b740;
+    /* report bgcolor*/
+    --color13: rgb(145, 151, 183, 0.25);
+    /* searchbar border shadow color*/
+    --color14: #f5f5f5;
+    /* searchbar bgcolor and EL bg color*/
+    --color15: #968BE5;
+    /* EL color*/
+    --color16: rgba(0, 0, 0, 0.12);
+    /* border bgcolor*/
+    --color17: rgb(150, 139, 229, 0.10);
+    /* table inner bgcolor*/
+    --color18: #968BE5;
+    /* table button bgcolor*/
+}
+
+/* ----------------------Main start----------------------------------------- */
+
+body {
+    background-color: var(--color1);
+    font-family: "Poppins", sans-serif;
+}
+
+/* Styling for dashboard_bglayer1 */
+
+.dashboard_bglayer1 {
+    background: var(--color2);
+    transition: all 0.3s ease-in-out 0s;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+/* Styling for dashboard_bglayer2 */
+
+.dashboard_bglayer2 {
+    height: 100vh;
+    background: var(--color3);
+    width: 100%;
+}
+
+/* ----------------------------------------------------------------------------*/
+/* Styling for glassPink_layer */
+
+/* .glassPink_layer {
+    background-image: url(../img/pink\ layer.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 30vw -150px;
+} */
+
+/* ----------------------------------------------- */
+/* Assessements styling */
+
+
+
+.left_side{
+    padding: 5%;
+}
+.left_side p {
+    text-align: left;
+    color: #333;
+    font-weight: 600;
+    font-size: 2rem;
+}
+.left_side p  span{
+   color: green 
+   ;
+}
+
+.left_side pre {
+    text-align: left;
+    color: #333;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.left_side p{
+   margin-bottom: 10%;
+}
+
+/* ----------------------------------------------------- */
+.right_side {
+    height: 100vh;
+    background-color: black;
+    color: #ffffff;
+    font-size: 2rem;
+    text-align: left;
+}
+
+.right_side pre {
+    width: 100%;
+}
+
+.right_side .align{
+    min-width:50%;
+    text-align: center;
+}
+
+.right_side .img5 {
+    width: 100%;
+    height: auto;
+}
+.right_side .img1{
+    width: 110%;
+    height: 50vh;
+    object-fit: cover;
+}
+
+
+.pleft {
+    padding-left: 40%;
+}
+
+.pleft1{
+    padding: 20%;
+}
+
+/* -------------------------------------------------- */
+.btn_submit {
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.btn_submit button {
+    background-color: #988AEA;
+    color: #ffffff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 2rem;
+    box-shadow: 1px 1px 5px #988AEA;
+    cursor: pointer;
+}
+
+.btn_ans {
+    padding: 8px 15px;
+    border: 3px solid #A5A5A5;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #ccc;
+    font-size: 2rem;
+    /* width:100%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* --------------------------------------------------- */
+
+pre .ans-fill[contenteditable]:empty::before {
+    content: '______';
+    display: inline-block;
+}
+pre .ref-line[contenteditable]:empty::before {
+    content: '______';
+    display: inline-block;
+}
+
+pre .ans-fill, .ref-line {
+    background-color: transparent;
+    color: #fff;
+    font-size: 2rem;
+    border-color: #fff;
+    outline: none;
+    display: inline-block;
+}
+
+.ans-fill:focus {
+    outline: none;
+}
+
+.selected {
+    border: 3px solid #A5A5A5;
+    border-radius: 10px;
+    color: black;
+    font-size: 2rem;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.selectednow {
+    outline: none;
+}
+
+/* ---------------------------- */
+.custom-overlay .ui-dialog-content {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    display: flex;
+    /* Add this line */
+    justify-content: center;
+    /* Add this line */
+    align-items: center;
+    /* Add this line */
+}
+
+.result-image {
+    /* width: 100px; */
+    height: 100px;
+}
+
+.popup {
+    display: none;
+    /* initially hidden */
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1000;
+    background-color: rgb(0, 0, 0, 0.55);
+}
+
+#custom-alert {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+}
+
+#custom-alert a img {
+    width: 80%;
+}
+.ans-hint-code.hint-hidden {
+  display: none;
+  cursor: pointer;
+}
+span{
+    color:#3c763d;
+}
+/* ----------------------END------------------------------------------------------ */
+
+
+/***
+====================================================================
+   Responsive - START
+====================================================================
+***/
+
+
+/* large laptop screen*/
+
+@media (min-width: 1440px) {}
+
+/* mobile screen*/
+
+@media (max-width: 577px) {}
+
+/* small laptop screen*/
+
+@media (max-width: 1024px) {}
+
+/* tablet screen*/
+
+@media (max-width: 768px) {}
+
+
+/*** 
+====================================================================
+   Responsive - END
+====================================================================
+***/

@@ -1,0 +1,74 @@
+#activities-sortable-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+.activity-slot {
+    border: 1px solid #ccc;
+    padding: 0px 30px 30px 30px;
+    position: relative;
+}
+.delete-activity-slot {
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+    font-size: 0.8em;
+}
+#add-activity-slot{
+    margin-top: 10px;
+}
+.activity-input-container{
+    margin: 10px 0px;
+}
+/* questions for activity */
+.el_two_columns {
+    display: flex;
+    justify-content: space-between;
+}
+
+.el_column {
+    flex: 1;
+}
+
+.el_column:first-child {
+    margin-right: 10px;
+}
+
+.el_column:last-child {
+    margin-left: 10px;
+}
+
+.el_textarea {
+    width: 100%;
+    height: 200px;
+    resize: vertical;
+}
+
+/* questions in activity page */
+#questions-sortable-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+.question-slot {
+    border: 1px solid #ccc;
+    padding: 0px 30px 30px 30px;
+    position: relative;
+}
+.delete-question-slot {
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+    font-size: 0.8em;
+}
+#add-question-slot{
+    margin-top: 10px;
+}
+.el_textarea {
+    width: 100%;
+    height: 200px;
+    resize: vertical;
+}
+.CodeMirror {
+    font-size: 16px; /* Adjust as needed */
+}

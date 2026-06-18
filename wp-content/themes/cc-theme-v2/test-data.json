@@ -1,0 +1,22 @@
+{
+  "_id": "test-cc-001",
+  "student_id": 999,
+  "Modules": [
+    {"module_id": 27, "module_name": "Html & Css",        "module_code": "F1",  "module_completed": true,  "total_activities": []},
+    {"module_id": 28, "module_name": "Image Art",         "module_code": "CA1", "module_completed": false, "total_activities": []},
+    {"module_id": 30, "module_name": "Pixel Patterns",    "module_code": "CM1", "module_completed": false, "total_activities": []},
+    {"module_id": 31, "module_name": "User Interface",    "module_code": "CW1", "module_completed": false, "total_activities": []},
+    {"module_id": 32, "module_name": "Elementary",        "module_code": "A1",  "module_completed": false, "total_activities": []},
+    {"module_id": 33, "module_name": "Web Animation",     "module_code": "F2",  "module_completed": true,  "total_activities": []},
+    {"module_id": 34, "module_name": "Vector Art",        "module_code": "CA2", "module_completed": false, "total_activities": []},
+    {"module_id": 35, "module_name": "Seamless Patterns", "module_code": "CM2", "module_completed": false, "total_activities": []},
+    {"module_id": 36, "module_name": "Landing Page",      "module_code": "CW2", "module_completed": false, "total_activities": []},
+    {"module_id": 38, "module_name": "Pro",               "module_code": "A2",  "module_completed": false, "total_activities": []},
+    {"module_id": 39, "module_name": "AI Coding",         "module_code": "F3",  "module_completed": true,  "total_activities": []},
+    {"module_id": 40, "module_name": "Algorithmic Art",   "module_code": "CA3", "module_completed": false, "total_activities": []},
+    {"module_id": 41, "module_name": "Generative Pattern","module_code": "CM3", "module_completed": false, "total_activities": []},
+    {"module_id": 43, "module_name": "Data Dashboard",    "module_code": "CW3", "module_completed": false, "total_activities": []},
+    {"module_id": 44, "module_name": "Master",            "module_code": "A3",  "module_completed": false, "total_activities": []}
+  ],
+  "Skills": []
+}

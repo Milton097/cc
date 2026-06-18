@@ -1,0 +1,107 @@
+/* slider */
+.not-completed {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+  
+  .slider {
+    overflow: hidden;
+    min-width: 100%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    cursor: pointer;
+  }
+  
+  .slider::-webkit-scrollbar {
+    background-color: transparent;
+  }
+  
+  .slider::-webkit-scrollbar-thumb {
+    background-color: #9CA8D6;
+    border-radius: 50px;
+  }
+  
+  /* .slide img {
+    margin-bottom: 50px;
+  }
+   */
+  .slide h1 {
+    position: absolute;
+    top: 50%;
+    left: 49%;
+    transform: translate(-50%, -50%);
+    font-size: 22px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 400;
+  }
+  
+  /* ----------------------------------------------------------- */
+  /* iframe styling   initially hidden  */
+  
+  .iframe {
+    display: none;
+    /* initially hidden */
+    position: absolute;
+    top: -53.7rem;
+    left: -3.8rem;
+    width: 106.7%;
+    min-height: 89vh;
+    border: 10px solid #fff;
+    border-radius: 25px;
+  }
+  
+  /* ----------------------------------------------------------- */
+  /* iframe close icon */
+  
+  .iframe_close-icon {
+    /* initially hidden */
+    display: none;
+    position: absolute;
+    top: -53rem;
+    font-size: 50px;
+    color: white;
+    cursor: pointer;
+    z-index: 999;
+  }
+  
+  .iframe_close-icon:hover {
+    color: red;
+  }
+  
+  /* ----------------------------------------------------------- */
+  /* iframe button icon */
+  
+  .iframe_btn button {
+    /* initially hidden */
+    display: none;
+    position: absolute;
+    top: -30px;
+    color: #ffffff;
+    background-color: #988AEA;
+    border-radius: 24px;
+    padding: 12px 24px;
+    font-weight: 700;
+    font-size: 16px;
+    z-index: 999;
+    border: none;
+    cursor: pointer;
+  }
+  
+  
+  
+  /* ----------------------------------------------------------- */
+  /* iframe menu icon */
+  
+  .iframe_menu-icon {
+    /* initially hidden */
+    display: none;
+    position: absolute;
+    top: -53rem;
+    right: 5px;
+    font-size: 50px;
+    color: white;
+    cursor: pointer;
+    z-index: 999;
+  }
+  

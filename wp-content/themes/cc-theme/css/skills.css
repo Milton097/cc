@@ -1,0 +1,18 @@
+.Skills {
+    width: 100%;
+    max-height: calc(100% - 40px);
+    overflow-y: auto;
+    scroll-behavior: smooth;
+  }
+  
+  .Skills::-webkit-scrollbar {
+    width: 10px;
+    background-color: transparent;
+  }
+  
+  .Skills::-webkit-scrollbar-thumb {
+    background-color: #fff;
+    border-radius: 50px;
+  }
+  
+  
